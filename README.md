@@ -44,13 +44,6 @@
   <img width="12" />
 </div>
 
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=JhonRainbow6.JhonRainbow6&"  />
-</div>
-
 ###
 
 <br clear="both">
